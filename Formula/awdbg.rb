@@ -1,45 +1,45 @@
 class Awdbg < Formula
   desc "Investigate awork tasks, Sentry issues, and SigNoz traces"
   homepage "https://github.com/awork-io/awork-debugger"
-  version "0.2.25"
+  version "0.2.26"
 
   # Release assets are private: set HOMEBREW_GITHUB_API_TOKEN to a token that can read awork-io/awork-debugger.
   # scripts/update-homebrew-formula.sh rewrites the version and the four platform blocks below.
   on_macos do
     on_arm do
-      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/824668634",
+      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/892713455",
           headers: [
             "Accept: application/octet-stream",
             "Authorization: Bearer #{ENV["HOMEBREW_GITHUB_API_TOKEN"]}",
           ]
-      sha256 "741ec197794f583a35c9212b9d94a3e52c880448467258ecb288bd762a3ae961"
+      sha256 "ac692fc72673587ca13010c65344aaa5a72a6d79477314005260879780cc9f96"
     end
     on_intel do
-      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/824668633",
+      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/892713452",
           headers: [
             "Accept: application/octet-stream",
             "Authorization: Bearer #{ENV["HOMEBREW_GITHUB_API_TOKEN"]}",
           ]
-      sha256 "36d21a5556dabf4ee4ddc87113627bbf6c30d1b98033cc930b428d71f26a34ec"
+      sha256 "e80d44c8ac74717107d28369715dd79bf372fa5075f7141fcf3ffa9ea98f916c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/824668635",
+      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/892713451",
           headers: [
             "Accept: application/octet-stream",
             "Authorization: Bearer #{ENV["HOMEBREW_GITHUB_API_TOKEN"]}",
           ]
-      sha256 "0e5c98bb574abc24de02e4447a3c617a5a04422ac75cff1bab6e1882ddc61ef5"
+      sha256 "61b82c194899a4662780aa3c631fb2b3c8fddc7686406c9e9c5370103c05d963"
     end
     on_intel do
-      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/824668624",
+      url "https://api.github.com/repos/awork-io/awork-debugger/releases/assets/892713445",
           headers: [
             "Accept: application/octet-stream",
             "Authorization: Bearer #{ENV["HOMEBREW_GITHUB_API_TOKEN"]}",
           ]
-      sha256 "0749fded25b5ae2ea054282d28094261b1834be4dc53d877c3fe0101625bb589"
+      sha256 "0d5db51bbdbdab972a464d56be570c803d61164af7e1b6b6cf6ff6d13d6949d6"
     end
   end
 
